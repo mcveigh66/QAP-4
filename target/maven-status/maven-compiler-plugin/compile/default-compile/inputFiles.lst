@@ -1,0 +1,10 @@
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/GolfClubApiApplication.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/controller/MemberController.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/controller/TournamentController.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/model/Member.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/model/MembershipType.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/model/Tournament.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/repository/MemberRepository.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/repository/TournamentRepository.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/service/MemberService.java
+/Users/declan/QAP-4/src/main/java/com/golfclub/api/service/TournamentService.java
